@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://[your-username].github.io/20250831kyouhateizideWeb/sitemap.xml
+
+# Crawl-delay for polite crawling
+Crawl-delay: 1

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="教職員向けの働き方改革支援サイト。定時帰宅を実現するニュースとWebアプリケーションを紹介">
+    <meta name="keywords" content="教職員,働き方改革,定時帰宅,教員,学校">
+    <meta name="author" content="教員お助けサイト">
+    <meta property="og:title" content="今日は定時で！ - 教員お助けサイト">
+    <meta property="og:description" content="教職員の働き方改革を支援するサイト。定時帰宅のための情報とツールを提供">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://[your-username].github.io/20250831kyouhateizideWeb/">
+    <title>今日は定時で！ - 教員お助けサイト</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="container">
+                <div class="nav-brand">
+                    <h1>今日は定時で！</h1>
+                    <span class="nav-subtitle">教員お助けサイト</span>
+                </div>
+                <button class="nav-toggle" aria-label="メニューを開く">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                <ul class="nav-menu">
+                    <li><a href="#news">ニュース</a></li>
+                    <li><a href="#apps">Webアプリ</a></li>
+                    <li><a href="#about">サイトについて</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h2 class="hero-title">教職員の皆さまの<br>働き方改革をサポート</h2>
+                    <p class="hero-description">定時帰宅を実現するための最新情報とWebツールをお届けします</p>
+                    <div class="hero-buttons">
+                        <a href="#news" class="btn btn-primary">最新ニュースを見る</a>
+                        <a href="#apps" class="btn btn-secondary">Webアプリを使う</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
+                        <rect width="400" height="300" fill="#f0f8ff"/>
+                        <circle cx="100" cy="100" r="50" fill="#4a90e2"/>
+                        <rect x="200" y="50" width="150" height="100" rx="10" fill="#50c878"/>
+                        <text x="275" y="105" font-family="Arial" font-size="14" fill="white" text-anchor="middle">定時帰宅</text>
+                        <path d="M50 200 Q200 150 350 200" stroke="#ff6b6b" stroke-width="3" fill="none"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <section id="news" class="news-section">
+            <div class="container">
+                <h2 class="section-title">働き方改革ニュース</h2>
+                <div class="news-grid" id="newsGrid">
+                    <div class="loading">ニュースを読み込み中...</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="apps" class="apps-section">
+            <div class="container">
+                <h2 class="section-title">便利なWebアプリケーション</h2>
+                <div class="apps-grid" id="appsGrid">
+                    <div class="loading">アプリ情報を読み込み中...</div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about-section">
+            <div class="container">
+                <h2 class="section-title">サイトについて</h2>
+                <div class="about-content">
+                    <p>「今日は定時で！」は、教職員の皆さまが定時に帰宅できるよう支援することを目的としたサイトです。</p>
+                    <p>働き方改革に関する明るいニュースや、業務効率化に役立つWebアプリケーションをご紹介しています。</p>
+                    <div class="features">
+                        <div class="feature-card">
+                            <h3>最新ニュース</h3>
+                            <p>働き方改革に関する前向きなニュースを定期更新</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3>便利ツール</h3>
+                            <p>業務効率化に役立つWebアプリケーションを紹介</p>
+                        </div>
+                        <div class="feature-card">
+                            <h3>レスポンシブ対応</h3>
+                            <p>PC・タブレット・スマホで快適に利用可能</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 今日は定時で！ - 教員お助けサイト</p>
+            <p>教職員の働き方改革を応援しています</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
